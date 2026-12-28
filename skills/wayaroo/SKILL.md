@@ -3,10 +3,11 @@ name: wayaroo
 description: >-
   Query Wayaroo's 20 free read-only MCP tools for live train, tram, bus, and ferry
   departures, transit fares, Park & Ride, cheapest AU & NZ fuel and price cycles,
-  open public toilets, EV chargers, parking, 14 community amenity layers, low-bridge
+  open public toilets, EV chargers, parking, 15 community amenity layers (including
+  20 CC BY Australian council kerbside bin-night schedules via `kind: "bins"`), low-bridge
   limits, road disruptions, weather and US AQI, earthquakes, bushfire warnings,
   Australian waterbodies/coastlines, and sky events. Use whenever the user asks
-  about local places, getting around, transit, fuel, amenities, hazards, or trip plans.
+  about local places, getting around, transit, fuel, bin nights, amenities, hazards, or trip plans.
 license: MIT
 ---
 

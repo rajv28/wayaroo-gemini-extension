@@ -3,7 +3,7 @@
     "wayaroo": {
       "url": "https://app.wayaroo.com/mcp",
       "headers": {
-        "User-Agent": "wayaroo-antigravity-plugin/2.0.0"
+        "User-Agent": "wayaroo-antigravity-plugin/2.1.0"
       },
       "tools": {
         "search_places": {
@@ -19,6 +19,9 @@
           "eager": true
         },
         "plan_trip": {
+          "eager": true
+        },
+        "community_amenities_nearby": {
           "eager": true
         }
       }

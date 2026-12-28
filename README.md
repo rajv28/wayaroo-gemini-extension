@@ -4,6 +4,7 @@ Connect **Google Antigravity** (`agy`, Antigravity App, Antigravity IDE) and **G
 
 - **Free & zero setup**: Public Streamable HTTP MCP endpoint (`https://app.wayaroo.com/mcp`) — no API key, OAuth login, or local server process required.
 - **Works everywhere**: Compatible with macOS, Linux, Windows, and headless Antigravity Remote Agents.
+- **Interactive Antigravity MCP App UI**: Visual tools (`cheapest_fuel`, `live_departures`, `find_toilets`, `plan_trip`, `weather_now`, `community_amenities_nearby` including `kind: "bins"`) render an interactive Light/Dark mini-map radar card (`ui://wayaroo/card.html`) inline in Google Antigravity chat.
 - **Grounded open data**: Returns source attributions and 1-tap `open_in_wayaroo` links that launch the live map, vehicle tracker, or turn-by-turn route on [app.wayaroo.com](https://app.wayaroo.com).
 
 ---
@@ -40,6 +41,7 @@ Bundled Gemini CLI slash commands:
 - `/wayaroo:departures <station or suburb>` — Next live train, tram, bus, and ferry departures
 - `/wayaroo:trip <from> to <to>` — Car, transit, cycling, walking, or Park & Ride trip plan
 - `/wayaroo:weather <place>` — Current temperature, feels-like, wind, rain, and US AQI
+- `/wayaroo:bins <Australian address or suburb>` — Upcoming kerbside council bin-night dates across 20 CC BY councils (`VIC`, `NSW`, `QLD`, `SA`, `WA`, `TAS`, `ACT`)
 
 ### Direct Streamable HTTP MCP Endpoint
 
@@ -73,7 +75,7 @@ Any MCP client supporting **Streamable HTTP** (`2025-03-26` / `2025-06-18` / `20
 | `ev_chargers_nearby` | Public EV charging stations with operator, plug types, fast DC power (kW), and distance (Open Charge Map + OpenStreetMap). |
 | `parking_nearby` | Off-street car parks (OpenStreetMap) plus live kerbside parking bay sensor status where council open data exists. |
 | `find_toilets` | Public toilets nearby (Australian National Public Toilet Map + OpenStreetMap worldwide) with live open-now status, hours, accessibility, and baby change. |
-| `community_amenities_nearby` | 14 open-data layers: `water`, `showers`, `rest`, `camping`, `aed`, `library`, `pharmacy`, `playgrounds`, `dogparks`, `picnic`, `lookouts`, `charge` (phone/powerbank kiosks), `bikes` (bike/scooter share), and `services` (hospitals/EDs). |
+| `community_amenities_nearby` | 15 open-data layers: `water`, `showers`, `rest`, `camping`, `aed`, `library`, `pharmacy`, `playgrounds`, `dogparks`, `picnic`, `lookouts`, `charge` (phone/powerbank kiosks), `bikes` (bike/scooter share), `services` (hospitals/EDs), and `bins` (20 CC BY Australian council kerbside bin-night schedules). |
 | `low_bridges_and_limits` | Mapped height clearance, weight, and length restrictions for trucks, vans, and caravans (OpenStreetMap ODbL; advisory only). |
 | `speed_limit_check` | Mapped speed limit, temporary roadworks speed reductions, and typical measured road speed (advisory only). |
 | `weather_now` | Temperature, feels-like, wind, rain, cloud cover, and US AQI (PM2.5) anywhere on Earth from NOAA GFS / GEFS-Aerosols forecasts. |

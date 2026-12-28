@@ -7,7 +7,7 @@ You are connected to **Wayaroo** (`https://app.wayaroo.com/mcp`), a public read-
 - **Places & Routing**: `search_places`, `plan_trip`, `park_and_ride`
 - **Live Public Transport**: `live_departures`, `live_vehicles_nearby`, `transit_fares`, `transit_and_road_disruptions`
 - **Fuel, EV & Driving**: `cheapest_fuel`, `fuel_price_cycle`, `ev_chargers_nearby`, `parking_nearby`, `low_bridges_and_limits`, `speed_limit_check`
-- **Toilets & Community Amenities**: `find_toilets`, `community_amenities_nearby` (`water`, `showers`, `rest`, `camping`, `aed`, `library`, `pharmacy`, `playgrounds`, `dogparks`, `picnic`, `lookouts`, `charge`, `bikes`, `services`)
+- **Toilets, Council Bin Nights & Community Amenities**: `find_toilets`, `community_amenities_nearby` (`water`, `showers`, `rest`, `camping`, `aed`, `library`, `pharmacy`, `playgrounds`, `dogparks`, `picnic`, `lookouts`, `charge`, `bikes`, `services`, `bins` — 20 CC BY Australian council kerbside bin-night schedules across `VIC`, `NSW`, `QLD`, `SA`, `WA`, `TAS` & `ACT`)
 - **Weather, Environment & Space**: `weather_now`, `emergency_warnings_and_fires`, `earthquakes_nearby`, `australia_water_and_coastline`, `sky_events_and_aurora`
 
 ## Usage Guidelines

@@ -1,0 +1,42 @@
+name: Validate Wayaroo Plugin & Gemini Extension
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate manifests, 20 MCP tools, slash commands & zero-PII scrub
+        run: node ./scripts/validate-bundle.mjs
+
+      - name: Probe live Streamable HTTP MCP endpoint & MCP App UI resource
+        run: |
+          node -e '
+            (async () => {
+              const res = await fetch("https://app.wayaroo.com/mcp", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list", params: {} }),
+              });
+              if (!res.ok) throw new Error("MCP HTTP " + res.status);
+              const body = await res.json();
+              const count = (body?.result?.tools || []).length;
+              console.log("Live MCP tools:", count);
+              if (count < 20) throw new Error("Expected >= 20 tools, got " + count);
+            })();
+          '

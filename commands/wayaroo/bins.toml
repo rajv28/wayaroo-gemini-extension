@@ -1,0 +1,3 @@
+description = "Check which kerbside council bins go out next at an Australian address or suburb via Wayaroo."
+prompt = """Use the Wayaroo MCP tools (`search_places` and `community_amenities_nearby` with `kind: "bins"`) to look up upcoming holiday-aware kerbside bin-night collection dates for: {{args}}.
+Report the council name, next pickup dates and bin lid streams (rubbish, recycle, FOGO/garden, glass), sorting notes, open-data licence credit, zero-storage privacy note, and the `open_in_wayaroo` link."""
