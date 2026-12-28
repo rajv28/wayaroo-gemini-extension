@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "wayaroo": {
+      "url": "https://app.wayaroo.com/mcp",
+      "headers": {
+        "User-Agent": "wayaroo-antigravity-plugin/2.0.0"
+      },
+      "tools": {
+        "search_places": {
+          "eager": true
+        },
+        "find_toilets": {
+          "eager": true
+        },
+        "cheapest_fuel": {
+          "eager": true
+        },
+        "live_departures": {
+          "eager": true
+        },
+        "plan_trip": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

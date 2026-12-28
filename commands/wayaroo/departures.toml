@@ -1,0 +1,3 @@
+description = "Show next live train, tram, bus, and ferry departures near a stop or suburb via Wayaroo."
+prompt = """Use the Wayaroo MCP tools (`search_places` and `live_departures`) to show upcoming live public transport departures near: {{args}}.
+Include route numbers, destinations, departure times/delays, platform or door-side hints when returned, and the `open_in_wayaroo` link."""

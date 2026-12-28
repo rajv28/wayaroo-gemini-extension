@@ -1,13 +1,14 @@
 {
   "name": "wayaroo",
-  "version": "1.0.0",
-  "description": "Live maps, public toilets open now, cheapest fuel prices, weather, air quality, and trip plans from Wayaroo.",
+  "version": "2.0.0",
+  "description": "Live transit departures, cheapest AU & NZ fuel, open public toilets, EV chargers, weather, air quality, hazards, and trip planning across 20 read-only tools.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "wayaroo": {
-      "url": "https://app.wayaroo.com/mcp",
-      "type": "http",
-      "description": "Wayaroo public read-only MCP server (Streamable HTTP, no authentication required)"
+      "httpUrl": "https://app.wayaroo.com/mcp",
+      "headers": {
+        "User-Agent": "wayaroo-gemini-extension/2.0.0"
+      }
     }
   }
 }

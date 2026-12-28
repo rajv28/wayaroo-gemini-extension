@@ -1,0 +1,3 @@
+description = "Find the cheapest fuel and current fuel price cycle near a place via Wayaroo."
+prompt = """Use the Wayaroo MCP tools (`search_places`, `cheapest_fuel`, and `fuel_price_cycle`) to find the cheapest fuel stations and price cycle advice for: {{args}}.
+If no fuel grade is specified, default to U91. Include station names, prices, data provenance notes (noting Victorian official prices are at least 24 hours old where applicable), and the `open_in_wayaroo` map link."""
