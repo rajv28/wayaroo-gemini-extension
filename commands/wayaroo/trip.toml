@@ -1,0 +1,3 @@
+description = "Plan a car, transit, bike, or walking trip (or Park & Ride) via Wayaroo."
+prompt = """Use the Wayaroo MCP `plan_trip` tool (and `park_and_ride` when drive-and-train fits) to plan this trip: {{args}}.
+Include travel time, distance, cost or fare details when available, and the `open_in_wayaroo` link."""

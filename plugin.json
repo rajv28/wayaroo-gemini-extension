@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "wayaroo",
+  "displayName": "Wayaroo",
+  "version": "2.1.0",
+  "description": "Live transit, cheapest AU & NZ fuel, 20-council bin nights, open toilets, EV chargers, weather, hazards & interactive MCP App cards across 20 tools.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find a public toilet open right now near Flinders Street Station, Melbourne",
+    "Where is the cheapest U91 fuel near Parramatta and where is the price cycle?",
+    "Show live train and tram departures and current weather near Circular Quay, Sydney"
+  ],
+  "author": {
+    "name": "Ozrsym Pty Ltd",
+    "url": "https://wayaroo.com"
+  },
+  "homepage": "https://wayaroo.com/ai.html",
+  "repository": "https://github.com/rajv28/wayaroo-gemini-extension",
+  "license": "MIT",
+  "keywords": [
+    "wayaroo",
+    "maps",
+    "transit",
+    "public-transport",
+    "fuel-prices",
+    "toilets",
+    "weather",
+    "air-quality",
+    "ev-chargers",
+    "navigation",
+    "australia",
+    "new-zealand"
+  ]
+}

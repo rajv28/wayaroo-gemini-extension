@@ -1,0 +1,14 @@
+{
+  "name": "wayaroo",
+  "version": "2.1.0",
+  "description": "Live transit, cheapest AU & NZ fuel, 20-council bin nights, open toilets, EV chargers, weather, hazards & interactive MCP App cards across 20 tools.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "wayaroo": {
+      "httpUrl": "https://app.wayaroo.com/mcp",
+      "headers": {
+        "User-Agent": "wayaroo-gemini-extension/2.1.0"
+      }
+    }
+  }
+}

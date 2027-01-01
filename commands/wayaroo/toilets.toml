@@ -1,0 +1,3 @@
+description = "Find open public toilets near a place with accessibility details via Wayaroo."
+prompt = """Use the Wayaroo MCP tools (`search_places` and `find_toilets` with `open_now: true`) to find open public toilets near: {{args}}.
+List distance, opening hours, accessibility/baby-change details, and the `open_in_wayaroo` link."""
